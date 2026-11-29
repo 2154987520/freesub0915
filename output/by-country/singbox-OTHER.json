@@ -6,68 +6,60 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "172.64.155.209",
+      "server": "104.18.41.190",
       "server_port": 443,
-      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
+      "uuid": "53580685-9d8b-42ca-9b84-c93765d9b952",
       "tls": {
         "enabled": true,
-        "server_name": "sinavm2.soft10.ir",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "server_name": "institutes-creativity-cards-affairs.trycloudflare.com",
+        "insecure": true
       },
       "transport": {
         "type": "ws",
-        "path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM",
+        "path": "/vl-53580685",
         "headers": {
-          "Host": "sinavm2.soft10.ir"
+          "Host": "institutes-creativity-cards-affairs.trycloudflare.com"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 02 - xiaohe",
-      "server": "172.64.155.209",
+      "server": "104.18.41.190",
       "server_port": 443,
-      "uuid": "14eccb4f-ca88-4732-b191-d8daacf63448",
+      "uuid": "b2593749-691c-428c-9481-14979cba3446",
       "tls": {
         "enabled": true,
-        "server_name": "sinavm3.soft10.ir",
+        "server_name": "xi.tbv.ccwu.cc",
         "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "safari"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM",
         "headers": {
-          "Host": "sinavm3.soft10.ir"
+          "Host": "xi.tbv.ccwu.cc"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 03 - xiaohe",
-      "server": "104.16.10.135",
+      "server": "104.18.41.190",
       "server_port": 443,
-      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "uuid": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
       "tls": {
         "enabled": true,
-        "server_name": "jp3.yohototo.top",
+        "server_name": "uua01.gg9901.uk",
         "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/tyxyws",
+        "path": "/images",
         "headers": {
-          "Host": "jp3.yohototo.top"
+          "Host": "uua01.gg9901.uk"
         }
       }
     },

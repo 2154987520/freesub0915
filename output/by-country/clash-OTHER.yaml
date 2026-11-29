@@ -5,49 +5,48 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 172.64.155.209
+  server: 104.18.41.190
   port: 443
   udp: true
   type: vless
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
   tls: true
-  servername: sinavm2.soft10.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /vl-53580685
     headers:
-      Host: sinavm2.soft10.ir
+      Host: institutes-creativity-cards-affairs.trycloudflare.com
 - name: 🌐 其他地区 (Other) 02 - xiaohe
-  server: 172.64.155.209
+  server: 104.18.41.190
   port: 443
   udp: true
   type: vless
-  uuid: 14eccb4f-ca88-4732-b191-d8daacf63448
+  uuid: b2593749-691c-428c-9481-14979cba3446
   tls: true
-  servername: sinavm3.soft10.ir
+  servername: xi.tbv.ccwu.cc
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: safari
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /
     headers:
-      Host: sinavm3.soft10.ir
+      Host: xi.tbv.ccwu.cc
 - name: 🌐 其他地区 (Other) 03 - xiaohe
-  server: 104.16.10.135
+  server: 104.18.41.190
   port: 443
   udp: true
   type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   tls: true
-  servername: jp3.yohototo.top
+  servername: uua01.gg9901.uk
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /images
     headers:
-      Host: jp3.yohototo.top
+      Host: uua01.gg9901.uk
 proxy-groups:
 - name: PROXIES
   type: select
