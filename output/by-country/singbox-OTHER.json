@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe",
-      "server": "188.114.97.1",
+      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
+      "server": "104.21.0.87",
       "server_port": 443,
-      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "tls": {
         "enabled": true,
-        "server_name": "orc.a56.me",
+        "server_name": "jp3.yohototo.top",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "android"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/cdnws",
+        "path": "/tyxyws",
         "headers": {
-          "Host": "orc.a56.me"
+          "Host": "jp3.yohototo.top"
         }
       }
     },
@@ -31,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
