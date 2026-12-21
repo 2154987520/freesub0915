@@ -41,8 +41,26 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇮🇱 以色列 (Israel) 05 - xiaohe",
+      "server": "104.24.9.103",
+      "server_port": 2083,
+      "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+      "tls": {
+        "enabled": true,
+        "server_name": "site.check-looks.space",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "site.check-looks.space"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇱 以色列 (Israel) 06 - xiaohe",
       "server": "169.150.248.97",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -62,7 +80,8 @@
         "🇮🇱 以色列 (Israel) 02 - xiaohe",
         "🇮🇱 以色列 (Israel) 03 - xiaohe",
         "🇮🇱 以色列 (Israel) 04 - xiaohe",
-        "🇮🇱 以色列 (Israel) 05 - xiaohe"
+        "🇮🇱 以色列 (Israel) 05 - xiaohe",
+        "🇮🇱 以色列 (Israel) 06 - xiaohe"
       ]
     },
     {
@@ -73,7 +92,8 @@
         "🇮🇱 以色列 (Israel) 02 - xiaohe",
         "🇮🇱 以色列 (Israel) 03 - xiaohe",
         "🇮🇱 以色列 (Israel) 04 - xiaohe",
-        "🇮🇱 以色列 (Israel) 05 - xiaohe"
+        "🇮🇱 以色列 (Israel) 05 - xiaohe",
+        "🇮🇱 以色列 (Israel) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
